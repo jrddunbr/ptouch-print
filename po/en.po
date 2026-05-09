@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ptouch-print 1.7\n"
 "Report-Msgid-Bugs-To: dominic@familie-radermacher.ch\n"
-"POT-Creation-Date: 2026-03-08 13:10+0100\n"
+"POT-Creation-Date: 2026-05-09 15:34-0400\n"
 "PO-Revision-Date: 2024-05-23 22:26-0400\n"
 "Last-Translator: dominic@familie-radermacher.ch\n"
 "Language-Team: English <en@translate.freefriends.org>\n"
@@ -95,92 +95,92 @@ msgstr ""
 msgid "debug: dumping raw status bytes\n"
 msgstr "debug: dumping raw status bytes\n"
 
-#: src/libptouch.c:359
+#: src/libptouch.c:360
 #, c-format
 msgid "debug: called ptouch_getstatus() with NULL ptdev\n"
 msgstr ""
 
-#: src/libptouch.c:369 src/libptouch.c:400
+#: src/libptouch.c:373 src/libptouch.c:404
 #, c-format
 msgid "read error: %s\n"
 msgstr "read error: %s\n"
 
-#: src/libptouch.c:374
+#: src/libptouch.c:378
 #, fuzzy, c-format
 msgid "timeout (%i sec) while waiting for status response\n"
 msgstr "timeout while waiting for status response\n"
 
-#: src/libptouch.c:383
+#: src/libptouch.c:387
 #, c-format
 msgid "unknown tape width of %imm, please report this.\n"
 msgstr "unknown tape width of %imm, please report this.\n"
 
-#: src/libptouch.c:389
+#: src/libptouch.c:393
 #, c-format
 msgid "got only 16 bytes... wondering what they are:\n"
 msgstr "got only 16 bytes... wondering what they are:\n"
 
-#: src/libptouch.c:393
+#: src/libptouch.c:397
 #, c-format
 msgid "read error: got %i instead of 32 bytes\n"
 msgstr "read error: got %i instead of 32 bytes\n"
 
-#: src/libptouch.c:396
+#: src/libptouch.c:400
 #, c-format
 msgid "strange status:\n"
 msgstr "strange status:\n"
 
-#: src/libptouch.c:398
+#: src/libptouch.c:402
 #, c-format
 msgid "trying to flush junk\n"
 msgstr "trying to flush junk\n"
 
-#: src/libptouch.c:403
+#: src/libptouch.c:407
 #, c-format
 msgid "got another %i bytes. now try again\n"
 msgstr "got another %i bytes. now try again\n"
 
-#: src/libptouch.c:410
+#: src/libptouch.c:414
 #, fuzzy, c-format
 msgid "debug: called ptouch_get_dpi() with NULL ptdev\n"
 msgstr "ptouch_rasterstart() failed\n"
 
-#: src/libptouch.c:419
+#: src/libptouch.c:423
 #, fuzzy, c-format
 msgid "debug: called ptouch_cal_tape_width() with NULL ptdev\n"
 msgstr "ptouch_rasterstart() failed\n"
 
-#: src/libptouch.c:430
+#: src/libptouch.c:434
 #, c-format
 msgid "printer with %d dpi not supported\n"
 msgstr ""
 
-#: src/libptouch.c:444
+#: src/libptouch.c:448
 #, fuzzy, c-format
 msgid "debug: called ptouch_get_max_lines() with NULL ptdev\n"
 msgstr "ptouch_rasterstart() failed\n"
 
-#: src/libptouch.c:448
+#: src/libptouch.c:452
 #, fuzzy, c-format
 msgid "debug: called ptouch_get_max_lines() with invalid fontsize_px\n"
 msgstr "ptouch_rasterstart() failed\n"
 
-#: src/libptouch.c:451
+#: src/libptouch.c:455
 #, c-format
 msgid "debug: calculated max lines %d \n"
 msgstr ""
 
-#: src/libptouch.c:458
+#: src/libptouch.c:462
 #, c-format
 msgid "debug: called ptouch_get_tape_width() with NULL ptdev\n"
 msgstr ""
 
-#: src/libptouch.c:467
+#: src/libptouch.c:471
 #, c-format
 msgid "debug: called ptouch_get_max_width() with NULL ptdev\n"
 msgstr ""
 
-#: src/libptouch.c:479
+#: src/libptouch.c:483
 #, c-format
 msgid "debug: called ptouch_sendraster() with NULL ptdev\n"
 msgstr ""

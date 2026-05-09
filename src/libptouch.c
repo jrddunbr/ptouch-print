@@ -354,6 +354,7 @@ int ptouch_getstatus(ptouch_dev ptdev, int timeout)
 	uint8_t buf[32] = {};
 	int i, r, tx=0, tries=0, maxtries=timeout*10;
 	struct timespec w;
+	const unsigned int read_timeout_ms = 100;
 
 	if (!ptdev) {
 		fprintf(stderr, _("debug: called ptouch_getstatus() with NULL ptdev\n"));
@@ -365,7 +366,10 @@ int ptouch_getstatus(ptouch_dev ptdev, int timeout)
 		w.tv_sec=0;
 		w.tv_nsec=100000000;	/* 0.1 sec */
 		r=nanosleep(&w, NULL);
-		if ((r=libusb_bulk_transfer(ptdev->h, 0x81, buf, 32, &tx, 0)) != 0) {
+		r=libusb_bulk_transfer(ptdev->h, 0x81, buf, 32, &tx, read_timeout_ms);
+		if (r == LIBUSB_ERROR_TIMEOUT) {
+			tx = 0;
+		} else if (r != 0) {
 			fprintf(stderr, _("read error: %s\n"), libusb_error_name(r));
 			return -1;
 		}

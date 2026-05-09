@@ -1,8 +1,13 @@
 # generated files
 build/
+build-local/
 
-# special directories
-/po
-!/po/POTFILES.in
-!/po/LINGUAS
-!/po/Makevars
+# local tooling
+.codex
+
+# translation sources are versioned; ignore only temp files
+po/*~
+
+# local Python artifacts under labels/
+labels/.venv/
+labels/__pycache__/
